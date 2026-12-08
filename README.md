@@ -151,3 +151,10 @@ I would expand the adversarial and multilingual test set, add more failure-handl
 ## AI-use note
 
 I used ChatGPT to help understand the assignment, discuss the hybrid agent design and safety considerations, troubleshoot implementation issues, and draft documentation. I reviewed and tested the implementation locally, including running the automated tests and live intent-classification examples. The final behavior is determined by the project code and the supplied tools, not by this documentation.
+
+
+
+
+## Architecture
+
+![Basket Lane Support Agent Architecture](architecture.png)
